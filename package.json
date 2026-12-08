@@ -1,0 +1,7 @@
+{
+  "name": "pack-your-bags",
+  "version": "1.0.0",
+  "private": true,
+  "description": "India travel discovery and trip-planning website",
+  "engines": { "node": ">=20" }
+}
